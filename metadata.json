@@ -1,0 +1,6 @@
+{
+  "name": "RobloxGram",
+  "description": "RobloxGram is a premium, Roblox-themed social media application styled like Instagram. It features customized Roblox profiles, full-bleed vertical scrolling reels, interactive feed posts with comment drawers, search interfaces, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
